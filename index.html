@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Master Home Paints — Hasnain Khan | Karachi</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --black: #080806;
+  --dark: #0f0e09;
+  --dark2: #1a1810;
+  --dark3: #252015;
+  --gold-bright: #f5c842;
+  --gold-mid: #c8860a;
+  --gold-deep: #8b5e0a;
+  --gold-muted: #c8a050;
+  --gold-pale: #f0e0b0;
+  --white: #ffffff;
+  --text-body: #d4c090;
+  --text-muted: #8a7850;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--black);
+  color: var(--text-body);
+  overflow-x: hidden;
+}
+
+/* ─── NAVBAR ─────────────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,8,6,0.97);
+  border-bottom: 1px solid var(--gold-deep);
+  padding: 0 48px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+
+.logo-badge {
+  width: 44px;
+  height: 44px;
+  background: var(--dark2);
+  border: 1.5px solid var(--gold-mid);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.logo-words { display: flex; flex-direction: column; }
+.logo-main { font-family: 'Cinzel', serif; font-size: 15px; color: var(--gold-bright); letter-spacing: 2px; font-weight: 600; }
+.logo-tagline { font-size: 10px; color: var(--text-muted); letter-spacing: 3px; margin-top: 1px; }
+
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a {
+  color: var(--gold-muted);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 400;
+  transition: color 0.2s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold-bright);
+  transition: width 0.3s;
+}
+.nav-links a:hover { color: var(--gold-bright); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta {
+  background: var(--gold-mid);
+  color: var(--black) !important;
+  padding: 9px 22px;
+  border-radius: 3px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+}
+.nav-cta::after { display: none !important; }
+.nav-cta:hover { background: var(--gold-bright) !important; color: var(--black) !important; }
+
+/* ─── HERO ─────────────────────────────────────── */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 48px;
+  background: var(--dark);
+}
+
+.hero-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(200,134,10,0.04) 60px, rgba(200,134,10,0.04) 61px),
+    repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(200,134,10,0.04) 60px, rgba(200,134,10,0.04) 61px);
+}
+
+.hero-accent-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, var(--gold-mid), transparent);
+}
+
+.hero-content { position: relative; z-index: 2; max-width: 680px; }
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.eyebrow-line { width: 40px; height: 1px; background: var(--gold-mid); }
+.eyebrow-text {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.hero h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.1;
+  color: var(--gold-bright);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.hero h1 .white { color: var(--white); }
+
+.hero-divider {
+  width: 80px;
+  height: 2px;
+  background: var(--gold-mid);
+  margin: 28px 0;
+}
+
+.hero-desc {
+  font-family: 'Crimson Text', serif;
+  font-size: 20px;
+  color: var(--text-body);
+  line-height: 1.7;
+  max-width: 520px;
+  margin-bottom: 44px;
+}
+
+.hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.btn-primary {
+  background: var(--gold-mid);
+  color: var(--black);
+  border: none;
+  padding: 16px 40px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-primary:hover { background: var(--gold-bright); transform: translateY(-1px); }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--gold-bright);
+  border: 1px solid var(--gold-mid);
+  padding: 16px 40px;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-secondary:hover { background: rgba(200,134,10,0.1); transform: translateY(-1px); }
+
+.hero-right {
+  position: absolute;
+  right: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: right;
+}
+.hero-big-text {
+  font-family: 'Cinzel', serif;
+  font-size: 180px;
+  font-weight: 700;
+  color: rgba(200,134,10,0.06);
+  line-height: 1;
+  user-select: none;
+  letter-spacing: -8px;
+}
+
+/* ─── STATS ─────────────────────────────────────── */
+.stats-bar {
+  background: var(--dark2);
+  border-top: 1px solid var(--dark3);
+  border-bottom: 1px solid var(--dark3);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat-item {
+  padding: 40px 24px;
+  text-align: center;
+  border-right: 1px solid var(--dark3);
+  position: relative;
+}
+.stat-item:last-child { border-right: none; }
+
+.stat-num {
+  font-family: 'Cinzel', serif;
+  font-size: 42px;
+  color: var(--gold-bright);
+  font-weight: 700;
+  line-height: 1;
+  display: block;
+}
+.stat-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 8px;
+  display: block;
+}
+
+/* ─── SECTIONS SHARED ─────────────────────────────── */
+.section { padding: 100px 48px; }
+.section.alt { background: var(--dark); }
+
+.section-header { margin-bottom: 64px; }
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.section-eyebrow span {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+}
+.section-eyebrow::before {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: var(--gold-mid);
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(28px, 3.5vw, 44px);
+  color: var(--gold-bright);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.section-desc {
+  font-family: 'Crimson Text', serif;
+  font-size: 18px;
+  color: var(--text-body);
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+/* ─── SERVICES ─────────────────────────────────────── */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  background: var(--dark3);
+  border: 1px solid var(--dark3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.svc {
+  background: var(--dark2);
+  padding: 40px 32px;
+  transition: background 0.25s;
+  cursor: default;
+}
+.svc:hover { background: var(--dark3); }
+
+.svc-num {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  color: var(--gold-deep);
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.svc-icon-wrap {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--gold-deep);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.svc-icon-wrap svg { width: 24px; height: 24px; stroke: var(--gold-mid); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.svc-title {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  color: var(--gold-pale);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.svc-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+/* ─── WHY US ─────────────────────────────────────── */
+.why-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.why-visual {
+  position: relative;
+}
+
+.why-big-card {
+  background: var(--dark2);
+  border: 1px solid var(--gold-deep);
+  border-radius: 12px;
+  padding: 48px 40px;
+  text-align: center;
+}
+
+.why-badge {
+  width: 80px;
+  height: 80px;
+  background: var(--dark3);
+  border: 2px solid var(--gold-mid);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.why-big-title {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  color: var(--gold-bright);
+  margin-bottom: 12px;
+}
+
+.why-big-sub {
+  font-family: 'Crimson Text', serif;
+  font-size: 16px;
+  color: var(--text-body);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.why-phone {
+  font-family: 'Cinzel', serif;
+  font-size: 15px;
+  color: var(--gold-mid);
+  letter-spacing: 2px;
+}
+
+.why-list { display: flex; flex-direction: column; gap: 0; }
+
+.why-item {
+  display: flex;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--dark3);
+  align-items: flex-start;
+}
+.why-item:first-child { padding-top: 0; }
+.why-item:last-child { border-bottom: none; }
+
+.why-dot {
+  width: 10px;
+  height: 10px;
+  background: var(--gold-mid);
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.why-item-title {
+  font-family: 'Cinzel', serif;
+  font-size: 14px;
+  color: var(--gold-pale);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.why-item-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ─── COLORS SECTION ─────────────────────────────────── */
+.color-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.color-tab {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  color: var(--text-muted);
+  padding: 9px 20px;
+  border-radius: 3px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Barlow', sans-serif;
+}
+.color-tab.active, .color-tab:hover {
+  background: var(--gold-mid);
+  color: var(--black);
+  border-color: var(--gold-mid);
+}
+.color-panel { display: none; }
+.color-panel.active { display: block; }
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 12px;
+}
+.color-swatch {
+  cursor: pointer;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.color-swatch:hover { transform: translateY(-4px); border-color: var(--gold-mid); }
+.swatch-box { height: 70px; width: 100%; }
+.swatch-info { background: var(--dark2); padding: 8px 6px; }
+.swatch-name { font-size: 10px; color: var(--gold-pale); display: block; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.swatch-code { font-size: 9px; color: var(--text-muted); font-family: monospace; margin-top: 2px; display: block; }
+.color-tip {
+  margin-top: 28px;
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-left: 3px solid var(--gold-mid);
+  border-radius: 0 6px 6px 0;
+  padding: 16px 20px;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+.color-tip strong { color: var(--gold-mid); font-weight: 500; }
+
+/* ─── TESTIMONIALS ─────────────────────────────────── */
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testi-card {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-radius: 10px;
+  padding: 32px 28px;
+  transition: border-color 0.25s;
+}
+.testi-card:hover { border-color: var(--gold-deep); }
+
+.testi-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+.star {
+  width: 14px;
+  height: 14px;
+  background: var(--gold-mid);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.testi-text {
+  font-family: 'Crimson Text', serif;
+  font-size: 17px;
+  color: var(--text-body);
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 24px;
+}
+
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testi-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--dark3);
+  border: 1px solid var(--gold-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  color: var(--gold-mid);
+  font-weight: 600;
+}
+
+.testi-name {
+  font-size: 13px;
+  color: var(--gold-pale);
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.testi-loc {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+/* ─── CONTACT ─────────────────────────────────────── */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info { display: flex; flex-direction: column; gap: 0; }
+
+.ci-item {
+  display: flex;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--dark3);
+  align-items: flex-start;
+}
+.ci-item:first-child { padding-top: 0; }
+.ci-item:last-child { border-bottom: none; }
+
+.ci-icon-box {
+  width: 48px;
+  height: 48px;
+  background: var(--dark2);
+  border: 1px solid var(--gold-deep);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.ci-icon-box svg { width: 20px; height: 20px; stroke: var(--gold-mid); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.ci-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.ci-value {
+  font-size: 14px;
+  color: var(--gold-pale);
+  line-height: 1.7;
+}
+
+.contact-form-box {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.form-title {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: var(--gold-bright);
+  margin-bottom: 8px;
+}
+
+.form-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.form-group { margin-bottom: 20px; }
+
+.form-label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  background: var(--dark3);
+  border: 1px solid rgba(200,134,10,0.2);
+  border-radius: 4px;
+  color: var(--gold-pale);
+  font-size: 14px;
+  padding: 13px 16px;
+  font-family: 'Barlow', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-input::placeholder { color: var(--text-muted); }
+.form-input:focus { border-color: var(--gold-mid); }
+
+textarea.form-input { resize: none; height: 110px; }
+
+.form-btn {
+  width: 100%;
+  background: var(--gold-mid);
+  color: var(--black);
+  border: none;
+  padding: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Barlow', sans-serif;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+.form-btn:hover { background: var(--gold-bright); }
+
+/* ─── FOOTER ─────────────────────────────────────── */
+footer {
+  background: var(--black);
+  border-top: 1px solid var(--dark3);
+  padding: 48px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.footer-brand-name {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  color: var(--gold-bright);
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.footer-brand-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 280px;
+}
+
+.footer-col-title {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--gold-mid);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--gold-pale); }
+
+.footer-bottom {
+  border-top: 1px solid var(--dark3);
+  padding-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-copy { font-size: 12px; color: var(--text-muted); }
+
+/* ─── WHATSAPP FLOATING BUTTON ───────────────────── */
+.wa-float {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.wa-bubble {
+  background: #25D366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+}
+.wa-bubble:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.5); }
+.wa-bubble svg { width: 32px; height: 32px; fill: #fff; }
+.wa-tooltip {
+  background: #1a1208;
+  color: #f5c842;
+  font-size: 12px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #c8860a;
+  white-space: nowrap;
+  font-family: 'Barlow', sans-serif;
+  letter-spacing: 0.5px;
+  animation: fadeInUp 0.4s ease both;
+}
+.wa-pulse {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(37,211,102,0.3);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* ─── GALLERY ─────────────────────────────────────── */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  gap: 12px;
+}
+.gallery-item {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--dark3);
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.25s;
+}
+.gallery-item:hover { border-color: var(--gold-mid); }
+.gallery-item.tall { grid-row: span 2; }
+.gallery-item.wide { grid-column: span 2; }
+.gallery-mock {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  font-family: 'Barlow', sans-serif;
+}
+.gallery-mock svg { opacity: 0.3; }
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-overlay-text {
+  color: var(--gold-bright);
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.gallery-note {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-family: 'Barlow', sans-serif;
+  line-height: 1.7;
+}
+.gallery-note a {
+  color: var(--gold-mid);
+  text-decoration: none;
+}
+
+/* ─── MAP ─────────────────────────────────────────── */
+.map-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 40px;
+  align-items: start;
+}
+.map-info-cards { display: flex; flex-direction: column; gap: 16px; }
+.map-card {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-radius: 10px;
+  padding: 22px 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: border-color 0.2s;
+}
+.map-card:hover { border-color: var(--gold-deep); }
+.map-card-icon {
+  width: 42px;
+  height: 42px;
+  background: var(--dark3);
+  border: 1px solid var(--gold-deep);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.map-card-icon svg { width: 18px; height: 18px; stroke: var(--gold-mid); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.map-card-label { font-size: 10px; letter-spacing: 3px; color: var(--gold-mid); text-transform: uppercase; margin-bottom: 5px; display: block; font-family: 'Barlow', sans-serif; }
+.map-card-val { font-size: 13px; color: var(--gold-pale); line-height: 1.7; font-family: 'Barlow', sans-serif; }
+.map-frame-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--dark3);
+  background: var(--dark2);
+}
+.map-frame-wrap iframe {
+  width: 100%;
+  height: 380px;
+  border: none;
+  display: block;
+  filter: grayscale(30%) contrast(1.05);
+}
+
+/* ─── ANIMATIONS ─────────────────────────────────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content > * {
+  animation: fadeInUp 0.7s ease both;
+}
+.hero-content > *:nth-child(1) { animation-delay: 0.1s; }
+.hero-content > *:nth-child(2) { animation-delay: 0.2s; }
+.hero-content > *:nth-child(3) { animation-delay: 0.3s; }
+.hero-content > *:nth-child(4) { animation-delay: 0.4s; }
+.hero-content > *:nth-child(5) { animation-delay: 0.5s; }
+.hero-content > *:nth-child(6) { animation-delay: 0.6s; }
+
+/* ─── RESPONSIVE ─────────────────────────────────── */
+@media (max-width: 900px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; }
+  .hero { padding: 60px 24px; }
+  .hero-right { display: none; }
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .stat-item:nth-child(2) { border-right: none; }
+  .section { padding: 70px 24px; }
+  .services-grid { grid-template-columns: 1fr; gap: 0; }
+  .why-layout { grid-template-columns: 1fr; gap: 40px; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-item.wide { grid-column: span 1; }
+  .map-layout { grid-template-columns: 1fr; }
+  .wa-float { bottom: 20px; right: 20px; }
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+  footer { padding: 40px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─── NAVBAR ─── -->
+<nav>
+  <a class="logo" href="#">
+    <div class="logo-badge">HM</div>
+    <div class="logo-words">
+      <span class="logo-main">Master Home Paints</span>
+      <span class="logo-tagline">Karachi, Pakistan</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#colors">Colors</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#map">Location</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+923191040008" class="nav-cta">Call Now</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-accent-line"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Karachi's Premium Paint Experts</span>
+    </div>
+    <h1>
+      Aapke Ghar Ko<br>
+      <span class="white">Naya</span> Rang<br>
+      Dein
+    </h1>
+    <div class="hero-divider"></div>
+    <p class="hero-desc">
+      Behtar paint, behtar finish, behtar zindagi. Hasnain Khan aur unki professional team aapke ghar aur office ko world-class look deti hai.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Free Quote Lein</a>
+      <a href="#services" class="btn-secondary">Hamari Services</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-big-text">HM</div>
+  </div>
+</section>
+
+<!-- ─── STATS ─── -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-num">500+</span>
+    <span class="stat-label">Projects Complete</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">10+</span>
+    <span class="stat-label">Saal Ka Tajruba</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">100%</span>
+    <span class="stat-label">Customer Satisfaction</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">24/7</span>
+    <span class="stat-label">Support Available</span>
+  </div>
+</div>
+
+<!-- ─── SERVICES ─── -->
+<section class="section alt" id="services">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Hamari Services</span></div>
+    <h2 class="section-title">Premium Painting Services</h2>
+    <p class="section-desc">Ghar ho ya office, andar ho ya bahar — hum har jagah premium quality deliver karte hain.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc">
+      <span class="svc-num">01</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      </div>
+      <div class="svc-title">Interior Painting</div>
+      <p class="svc-desc">Walls, ceilings, doors aur windows — ghar ke andar har jagah flawless finish ke saath premium paints lagaye jaate hain.</p>
+    </div>
+    <div class="svc">
+      <span class="svc-num">02</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><rect x="9" y="12" width="6" height="9"/></svg>
+      </div>
+      <div class="svc-title">Exterior Painting</div>
+      <p class="svc-desc">Bahar ki diwarein weatherproof paint se protect karte hain — dhoop, baarish aur namak se mahfooz.</p>
+    </div>
+    <div class="svc">
+      <span class="svc-num">03</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+      </div>
+      <div class="svc-title">Texture & 3D Design</div>
+      <p class="svc-desc">Special texture aur 3D effects se aapki diwarein ek art piece ban jaati hain — alag, khoobsoorat, yaadgaar.</p>
+    </div>
+    <div class="svc">
+      <span class="svc-num">04</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M10 20v-5h4v5"/></svg>
+      </div>
+      <div class="svc-title">Commercial Work</div>
+      <p class="svc-desc">Offices, shops, plazas — bade se bade projects bhi waqt par aur budget mein complete karte hain.</p>
+    </div>
+    <div class="svc">
+      <span class="svc-num">05</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <div class="svc-title">Wall Polishing & POP</div>
+      <p class="svc-desc">Mirror polish aur POP work se aapka ghar luxury hotel jaisa nazar aata hai — smooth, shiny, perfect.</p>
+    </div>
+    <div class="svc">
+      <span class="svc-num">06</span>
+      <div class="svc-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      <div class="svc-title">Free Consultation</div>
+      <p class="svc-desc">Rang ka chunav, design advice, aur budget planning — bilkul free. Aaj hi call karein aur mashwara lein.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY US ─── -->
+<section class="section" id="why">
+  <div class="why-layout">
+    <div class="why-visual">
+      <div class="section-header">
+        <div class="section-eyebrow"><span>Hamari Khasoosiyat</span></div>
+        <h2 class="section-title">Hum Se<br>Behtar Kaun?</h2>
+        <p class="section-desc">Sirf rang nahi lagate — aapka ghar banana hamaari zimmedari hai.</p>
+      </div>
+      <div class="why-big-card">
+        <div class="why-badge">HK</div>
+        <div class="why-big-title">Hasnain Khan</div>
+        <p class="why-big-sub">10+ saal se Karachi ke ghar aur offices ko khoobasoorat bana rahe hain. Aapka trust hamaari sabse badi kamyabi hai.</p>
+        <div class="why-phone">+92 319 1040008</div>
+      </div>
+    </div>
+    <div class="why-list">
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">Premium Quality Paints</div>
+          <p class="why-item-desc">Sirf top brands — Berger, Dulux, Nippon. Sasta kaam nahi, pysay wasool kaam.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">Experienced Professional Team</div>
+          <p class="why-item-desc">Trained painters jo kaam mein poori mehnat lagate hain — koi shortcuts nahi.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">On-Time Delivery — Guarantee</div>
+          <p class="why-item-desc">Jo date dein, us par kaam poora. Waqt ki qadr karte hain — aapki aur apni bhi.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">Saaf Suthra Kaam</div>
+          <p class="why-item-desc">Kaam ke baad ghar bilkul saaf chhod kar jaate hain. Gandgi ki zimmedari hamari.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">Karachi Mein Behtareen Rate</div>
+          <p class="why-item-desc">Competitive prices — koi hidden charges nahi, jo bola wohi liya.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-dot"></div>
+        <div>
+          <div class="why-item-title">After-Work Customer Support</div>
+          <p class="why-item-desc">Kaam ke baad bhi koi masla ho toh hum hain — call karo kab bhi, jawab milega.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── COLORS ─── -->
+<section class="section" id="colors">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Paint Color Catalog</span></div>
+    <h2 class="section-title">Hamare Rang — Aapka Chunav</h2>
+    <p class="section-desc">Interior, exterior, aur water-based paints ke hazaron rango mein se apna pasandida chunen. Har rang premium quality mein available hai.</p>
+  </div>
+
+  <div class="color-tabs">
+    <button class="color-tab active" onclick="showPanel('interior')">Interior Colors</button>
+    <button class="color-tab" onclick="showPanel('exterior')">Exterior Colors</button>
+    <button class="color-tab" onclick="showPanel('water')">Water-Based (Math)</button>
+    <button class="color-tab" onclick="showPanel('texture')">Texture Shades</button>
+    <button class="color-tab" onclick="showPanel('special')">Special Finishes</button>
+  </div>
+
+  <!-- Interior -->
+  <div class="color-panel active" id="panel-interior">
+    <div class="color-grid">
+      <div class="color-swatch"><div class="swatch-box" style="background:#FAFAF8;"></div><div class="swatch-info"><span class="swatch-name">Pure White</span><span class="swatch-code">INT-001</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F5F0E8;"></div><div class="swatch-info"><span class="swatch-name">Ivory Cream</span><span class="swatch-code">INT-002</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#EDE0C8;"></div><div class="swatch-info"><span class="swatch-name">Warm Sand</span><span class="swatch-code">INT-003</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D4B896;"></div><div class="swatch-info"><span class="swatch-name">Caramel</span><span class="swatch-code">INT-004</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8A882;"></div><div class="swatch-info"><span class="swatch-name">Almond</span><span class="swatch-code">INT-005</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B8956A;"></div><div class="swatch-info"><span class="swatch-name">Wheat Gold</span><span class="swatch-code">INT-006</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F2E4D0;"></div><div class="swatch-info"><span class="swatch-name">Peach Blush</span><span class="swatch-code">INT-007</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8D5C0;"></div><div class="swatch-info"><span class="swatch-name">Linen</span><span class="swatch-code">INT-008</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8E0D5;"></div><div class="swatch-info"><span class="swatch-name">Pearl Grey</span><span class="swatch-code">INT-009</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8C4BC;"></div><div class="swatch-info"><span class="swatch-name">Silver Mist</span><span class="swatch-code">INT-010</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A8A49C;"></div><div class="swatch-info"><span class="swatch-name">Stone Grey</span><span class="swatch-code">INT-011</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#787470;"></div><div class="swatch-info"><span class="swatch-name">Slate</span><span class="swatch-code">INT-012</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D4C4E0;"></div><div class="swatch-info"><span class="swatch-name">Lavender</span><span class="swatch-code">INT-013</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B8A0CC;"></div><div class="swatch-info"><span class="swatch-name">Lilac</span><span class="swatch-code">INT-014</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#9478B4;"></div><div class="swatch-info"><span class="swatch-name">Violet Dusk</span><span class="swatch-code">INT-015</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8D8E8;"></div><div class="swatch-info"><span class="swatch-name">Sky Blue</span><span class="swatch-code">INT-016</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A0C0D8;"></div><div class="swatch-info"><span class="swatch-name">Powder Blue</span><span class="swatch-code">INT-017</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#6890B4;"></div><div class="swatch-info"><span class="swatch-name">Calm Blue</span><span class="swatch-code">INT-018</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#3860A0;"></div><div class="swatch-info"><span class="swatch-name">Royal Blue</span><span class="swatch-code">INT-019</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8E0D4;"></div><div class="swatch-info"><span class="swatch-name">Mint Green</span><span class="swatch-code">INT-020</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A0C8B0;"></div><div class="swatch-info"><span class="swatch-name">Sage</span><span class="swatch-code">INT-021</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#70A888;"></div><div class="swatch-info"><span class="swatch-name">Eucalyptus</span><span class="swatch-code">INT-022</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F8D8C0;"></div><div class="swatch-info"><span class="swatch-name">Apricot</span><span class="swatch-code">INT-023</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0B08C;"></div><div class="swatch-info"><span class="swatch-name">Melon</span><span class="swatch-code">INT-024</span></div></div>
+    </div>
+    <div class="color-tip"><strong>Tip:</strong> Interior colors mein low-VOC formulas best hain — ghar ke andar air quality behtareen rehti hai. Hasnain bhai se free color consultation lein!</div>
+  </div>
+
+  <!-- Exterior -->
+  <div class="color-panel" id="panel-exterior">
+    <div class="color-grid">
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0ECE4;"></div><div class="swatch-info"><span class="swatch-name">Off White</span><span class="swatch-code">EXT-001</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E0D8C8;"></div><div class="swatch-info"><span class="swatch-name">Parchment</span><span class="swatch-code">EXT-002</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8B898;"></div><div class="swatch-info"><span class="swatch-name">Desert Sand</span><span class="swatch-code">EXT-003</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B0906C;"></div><div class="swatch-info"><span class="swatch-name">Sandstone</span><span class="swatch-code">EXT-004</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#987050;"></div><div class="swatch-info"><span class="swatch-name">Clay Brown</span><span class="swatch-code">EXT-005</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#785038;"></div><div class="swatch-info"><span class="swatch-name">Terracotta</span><span class="swatch-code">EXT-006</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#604030;"></div><div class="swatch-info"><span class="swatch-name">Brick Red</span><span class="swatch-code">EXT-007</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8C8A8;"></div><div class="swatch-info"><span class="swatch-name">Stucco</span><span class="swatch-code">EXT-008</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B8B0A0;"></div><div class="swatch-info"><span class="swatch-name">Warm Grey</span><span class="swatch-code">EXT-009</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#908880;"></div><div class="swatch-info"><span class="swatch-name">Gravel</span><span class="swatch-code">EXT-010</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#686060;"></div><div class="swatch-info"><span class="swatch-name">Charcoal</span><span class="swatch-code">EXT-011</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#3C3C3C;"></div><div class="swatch-info"><span class="swatch-name">Graphite</span><span class="swatch-code">EXT-012</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#5C7858;"></div><div class="swatch-info"><span class="swatch-name">Olive Green</span><span class="swatch-code">EXT-013</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#486048;"></div><div class="swatch-info"><span class="swatch-name">Forest</span><span class="swatch-code">EXT-014</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#304830;"></div><div class="swatch-info"><span class="swatch-name">Dark Green</span><span class="swatch-code">EXT-015</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#4870A0;"></div><div class="swatch-info"><span class="swatch-name">Ocean Blue</span><span class="swatch-code">EXT-016</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#285888;"></div><div class="swatch-info"><span class="swatch-name">Deep Navy</span><span class="swatch-code">EXT-017</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8C870;"></div><div class="swatch-info"><span class="swatch-name">Sunflower</span><span class="swatch-code">EXT-018</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D4A030;"></div><div class="swatch-info"><span class="swatch-name">Amber Gold</span><span class="swatch-code">EXT-019</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C04828;"></div><div class="swatch-info"><span class="swatch-name">Flame Red</span><span class="swatch-code">EXT-020</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#982020;"></div><div class="swatch-info"><span class="swatch-name">Deep Red</span><span class="swatch-code">EXT-021</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E0E8D0;"></div><div class="swatch-info"><span class="swatch-name">Pale Sage</span><span class="swatch-code">EXT-022</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D0D8E8;"></div><div class="swatch-info"><span class="swatch-name">Mist Blue</span><span class="swatch-code">EXT-023</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#1C1C1C;"></div><div class="swatch-info"><span class="swatch-name">Jet Black</span><span class="swatch-code">EXT-024</span></div></div>
+    </div>
+    <div class="color-tip"><strong>Tip:</strong> Exterior paints weatherproof hone chahiye — Karachi ki garmi aur namak mein sirf premium weather-shield paints tikti hain. Hum sirf tested brands use karte hain.</div>
+  </div>
+
+  <!-- Water Based / Math -->
+  <div class="color-panel" id="panel-water">
+    <div class="color-grid">
+      <div class="color-swatch"><div class="swatch-box" style="background:#FFFFFF;border:1px solid #ddd;"></div><div class="swatch-info"><span class="swatch-name">Snow White</span><span class="swatch-code">WB-001</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F8F4EE;"></div><div class="swatch-info"><span class="swatch-name">Milk White</span><span class="swatch-code">WB-002</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0E8D8;"></div><div class="swatch-info"><span class="swatch-name">Cream</span><span class="swatch-code">WB-003</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8E0C8;"></div><div class="swatch-info"><span class="swatch-name">Butter</span><span class="swatch-code">WB-004</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F4E8D8;"></div><div class="swatch-info"><span class="swatch-name">Soft Peach</span><span class="swatch-code">WB-005</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#ECD8C8;"></div><div class="swatch-info"><span class="swatch-name">Blush Pink</span><span class="swatch-code">WB-006</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0D8D8;"></div><div class="swatch-info"><span class="swatch-name">Rose Dust</span><span class="swatch-code">WB-007</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E4D0E8;"></div><div class="swatch-info"><span class="swatch-name">Soft Mauve</span><span class="swatch-code">WB-008</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8E8F0;"></div><div class="swatch-info"><span class="swatch-name">Baby Blue</span><span class="swatch-code">WB-009</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8E0F0;"></div><div class="swatch-info"><span class="swatch-name">Ice Blue</span><span class="swatch-code">WB-010</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B8D8E8;"></div><div class="swatch-info"><span class="swatch-name">Aqua</span><span class="swatch-code">WB-011</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8F0E8;"></div><div class="swatch-info"><span class="swatch-name">Pale Mint</span><span class="swatch-code">WB-012</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8E8D8;"></div><div class="swatch-info"><span class="swatch-name">Soft Green</span><span class="swatch-code">WB-013</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8E8C8;"></div><div class="swatch-info"><span class="swatch-name">Pistachio</span><span class="swatch-code">WB-014</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0F0D8;"></div><div class="swatch-info"><span class="swatch-name">Soft Yellow</span><span class="swatch-code">WB-015</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0E0C0;"></div><div class="swatch-info"><span class="swatch-name">Pale Gold</span><span class="swatch-code">WB-016</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8D8B8;"></div><div class="swatch-info"><span class="swatch-name">Wheat</span><span class="swatch-code">WB-017</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8E4E0;"></div><div class="swatch-info"><span class="swatch-name">Light Grey</span><span class="swatch-code">WB-018</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8D4CC;"></div><div class="swatch-info"><span class="swatch-name">Pebble</span><span class="swatch-code">WB-019</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8C4B8;"></div><div class="swatch-info"><span class="swatch-name">Greige</span><span class="swatch-code">WB-020</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8D8E4;"></div><div class="swatch-info"><span class="swatch-name">Orchid Mist</span><span class="swatch-code">WB-021</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F4ECE0;"></div><div class="swatch-info"><span class="swatch-name">Champagne</span><span class="swatch-code">WB-022</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E0ECD8;"></div><div class="swatch-info"><span class="swatch-name">Dew Drop</span><span class="swatch-code">WB-023</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8E4EC;"></div><div class="swatch-info"><span class="swatch-name">Frost</span><span class="swatch-code">WB-024</span></div></div>
+    </div>
+    <div class="color-tip"><strong>Water-Based (Math) Paint:</strong> Yeh paints environment-friendly hain, jaldi sookh jaate hain, aur andar use ke liye best hain. Bacchon ke kamre, kitchen aur bathroom ke liye perfect choice. Easy to clean — sirf paani se!</div>
+  </div>
+
+  <!-- Texture -->
+  <div class="color-panel" id="panel-texture">
+    <div class="color-grid">
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8E0D0;background-image:repeating-linear-gradient(45deg,rgba(0,0,0,0.05) 0,rgba(0,0,0,0.05) 1px,transparent 0,transparent 50%);background-size:4px 4px;"></div><div class="swatch-info"><span class="swatch-name">Sand Texture</span><span class="swatch-code">TX-001</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D0C8B8;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,0.08) 0,rgba(0,0,0,0.08) 1px,transparent 0,transparent 6px);"></div><div class="swatch-info"><span class="swatch-name">Linen Weave</span><span class="swatch-code">TX-002</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8B890;"></div><div class="swatch-info"><span class="swatch-name">Stone Beige</span><span class="swatch-code">TX-003</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#B8A880;"></div><div class="swatch-info"><span class="swatch-name">Rough Clay</span><span class="swatch-code">TX-004</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A89870;"></div><div class="swatch-info"><span class="swatch-name">Amber Stone</span><span class="swatch-code">TX-005</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#987858;"></div><div class="swatch-info"><span class="swatch-name">Earth Brown</span><span class="swatch-code">TX-006</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C8C0B0;"></div><div class="swatch-info"><span class="swatch-name">Marble Grey</span><span class="swatch-code">TX-007</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A8A098;"></div><div class="swatch-info"><span class="swatch-name">Granite</span><span class="swatch-code">TX-008</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#888078;"></div><div class="swatch-info"><span class="swatch-name">Slate Ash</span><span class="swatch-code">TX-009</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#706860;"></div><div class="swatch-info"><span class="swatch-name">Dark Stone</span><span class="swatch-code">TX-010</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8C8A0;"></div><div class="swatch-info"><span class="swatch-name">Tuscan Gold</span><span class="swatch-code">TX-011</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#C0A870;"></div><div class="swatch-info"><span class="swatch-name">Venetian</span><span class="swatch-code">TX-012</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#A08848;"></div><div class="swatch-info"><span class="swatch-name">Rustic Gold</span><span class="swatch-code">TX-013</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#786038;"></div><div class="swatch-info"><span class="swatch-name">Antique</span><span class="swatch-code">TX-014</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#503820;"></div><div class="swatch-info"><span class="swatch-name">Dark Walnut</span><span class="swatch-code">TX-015</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#D8D0E8;"></div><div class="swatch-info"><span class="swatch-name">Soft Lilac</span><span class="swatch-code">TX-016</span></div></div>
+    </div>
+    <div class="color-tip"><strong>Texture Finishes:</strong> Texture paint sirf rang nahi, diwar ko 3D feel deta hai. Rough stone se smooth marble tak — aapke room ka character bilkul alag ho jata hai. Yeh long-lasting bhi hota hai!</div>
+  </div>
+
+  <!-- Special -->
+  <div class="color-panel" id="panel-special">
+    <div class="color-grid">
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#f5c842,#c8860a,#f5c842);"></div><div class="swatch-info"><span class="swatch-name">Metallic Gold</span><span class="swatch-code">SP-001</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#C0C0C0,#E8E8E8,#A0A0A0);"></div><div class="swatch-info"><span class="swatch-name">Silver Metal</span><span class="swatch-code">SP-002</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#B87333,#E8A060,#B87333);"></div><div class="swatch-info"><span class="swatch-name">Bronze</span><span class="swatch-code">SP-003</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#2D4A2D,#5C8A5C,#2D4A2D);"></div><div class="swatch-info"><span class="swatch-name">Patina Green</span><span class="swatch-code">SP-004</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F8F4F0;"></div><div class="swatch-info"><span class="swatch-name">Pearl White</span><span class="swatch-code">SP-005</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#F0E8D8;opacity:0.9;border:1px solid #c8a050;"></div><div class="swatch-info"><span class="swatch-name">Satin Cream</span><span class="swatch-code">SP-006</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#E8E0D0;"></div><div class="swatch-info"><span class="swatch-name">Matte Ivory</span><span class="swatch-code">SP-007</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#1C1C1C;"></div><div class="swatch-info"><span class="swatch-name">Matte Black</span><span class="swatch-code">SP-008</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#C8D8F0,#90B8E8,#C8D8F0);"></div><div class="swatch-info"><span class="swatch-name">Pearlescent Blue</span><span class="swatch-code">SP-009</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#D8C0E0,#B890D0,#D8C0E0);"></div><div class="swatch-info"><span class="swatch-name">Pearl Mauve</span><span class="swatch-code">SP-010</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#C8E8D8,#90D0B0,#C8E8D8);"></div><div class="swatch-info"><span class="swatch-name">Pearl Mint</span><span class="swatch-code">SP-011</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#F8D8C0,#F0B080,#F8D8C0);"></div><div class="swatch-info"><span class="swatch-name">Rose Gold</span><span class="swatch-code">SP-012</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:#2C2820;"></div><div class="swatch-info"><span class="swatch-name">Ebony Matt</span><span class="swatch-code">SP-013</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#E8E0C8,#D0C098,#E8E0C8);"></div><div class="swatch-info"><span class="swatch-name">Antique Gold</span><span class="swatch-code">SP-014</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#D8C8C0,#C0A898,#D8C8C0);"></div><div class="swatch-info"><span class="swatch-name">Copper Blush</span><span class="swatch-code">SP-015</span></div></div>
+      <div class="color-swatch"><div class="swatch-box" style="background:linear-gradient(135deg,#F0EEE8,#D8D4C8,#F0EEE8);"></div><div class="swatch-info"><span class="swatch-name">Gloss White</span><span class="swatch-code">SP-016</span></div></div>
+    </div>
+    <div class="color-tip"><strong>Special Finishes:</strong> Metallic, pearl aur gloss finishes aapke ghar ko ek luxury feel dete hain jo ordinary paint nahi de sakti. Sirf skilled painters hi inhe theek se laga sakte hain — aur hum expert hain!</div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section class="section alt" id="reviews">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Customer Reviews</span></div>
+    <h2 class="section-title">Hamare Customers<br>Kya Kehte Hain</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Hasnain bhai ne hamare ghar ka kaam itni mehnat se kiya — har kona perfect hai. Rang ka chunav bhi unhon ne kiya jo sach mein zabardast nikla!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AK</div>
+        <div>
+          <div class="testi-name">Ahmed Khan</div>
+          <div class="testi-loc">Gulshan-e-Iqbal, Karachi</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Office ka poora paint kaam 3 din mein ho gaya — waqt par, saaf aur professional. Team ne koi zyada paisa nahi liya. Definitely recommend!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SR</div>
+        <div>
+          <div class="testi-name">Sara Rehman</div>
+          <div class="testi-loc">F.B Area, Karachi</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="testi-text">"Texture work ne ghar ka poora look badal diya. Log poochhte hain kisi designer se karaya? Main kehta hoon — Master Home Paints!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">MZ</div>
+        <div>
+          <div class="testi-name">Muhammad Zain</div>
+          <div class="testi-loc">North Karachi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section class="section" id="contact">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Rabta Karein</span></div>
+    <h2 class="section-title">Aaj Hi Baat Karein</h2>
+    <p class="section-desc">Free quote lein, mashwara karein — koi bhi sawaal ho, hum hazir hain.</p>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <div class="ci-item">
+        <div class="ci-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.16a16 16 0 006.93 6.93l1.52-1.52a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div>
+          <span class="ci-label">Phone / WhatsApp</span>
+          <div class="ci-value">+92 319 1040008<br>+92 336 2229590</div>
+        </div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <span class="ci-label">Email</span>
+          <div class="ci-value">HMpaint.pk@gmail.com</div>
+        </div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-icon-box">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <span class="ci-label">Address</span>
+          <div class="ci-value">Sur #0884, Plot B-554, Block-2,<br>Bhangoria Goth, F.B Area,<br>Karachi.</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-box">
+      <div class="form-title">Quote Request</div>
+      <p class="form-sub">Apna naam aur number dein — hum jald se jald rabta karenge.</p>
+      <div class="form-group">
+        <label class="form-label">Aapka Naam</label>
+        <input class="form-input" type="text" placeholder="Full name..."/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Phone Number</label>
+        <input class="form-input" type="tel" placeholder="+92 3XX XXXXXXX"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Service Chahiye</label>
+        <select class="form-input" style="cursor:pointer;">
+          <option value="">Select karein...</option>
+          <option>Interior Painting</option>
+          <option>Exterior Painting</option>
+          <option>Texture & 3D Design</option>
+          <option>Commercial Work</option>
+          <option>Wall Polishing & POP</option>
+          <option>Free Consultation</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message (Optional)</label>
+        <textarea class="form-input" placeholder="Kuch aur batana chahte hain..."></textarea>
+      </div>
+      <button class="form-btn" onclick="alert('Shukriya! Hasnain bhai jald hi aapse rabta karenge. 🙏')">Quote Bhejein →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── GALLERY ─── -->
+<section class="section" id="gallery">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Hamara Kaam</span></div>
+    <h2 class="section-title">Before & After Gallery</h2>
+    <p class="section-desc">Hamare kaam ki jhalak — har project mein quality aur dedication nazar aati hai.</p>
+  </div>
+  <div class="gallery-grid">
+
+    <div class="gallery-item tall" style="background:#1a1208;">
+      <div class="gallery-mock" style="background:linear-gradient(160deg,#2a1f08,#1a1208);min-height:360px;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c8860a" stroke-width="1" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <span style="color:#c8a050;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">INTERIOR PROJECT</span>
+        <span style="color:#8a6830;font-size:10px;font-family:'Barlow',sans-serif;">F.B Area, Karachi</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">Interior Living Room</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">Gulshan-e-Iqbal</div>
+      </div>
+    </div>
+
+    <div class="gallery-item" style="background:#0f1a0a;">
+      <div class="gallery-mock" style="background:linear-gradient(135deg,#0f1a0a,#1a2a10);min-height:175px;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#70a060" stroke-width="1" stroke-linecap="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><rect x="9" y="12" width="6" height="9"/></svg>
+        <span style="color:#80c070;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">EXTERIOR</span>
+        <span style="color:#507040;font-size:10px;font-family:'Barlow',sans-serif;">Villa Painting</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">Exterior Villa</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">North Karachi</div>
+      </div>
+    </div>
+
+    <div class="gallery-item" style="background:#1a0f1a;">
+      <div class="gallery-mock" style="background:linear-gradient(135deg,#1a0f1a,#2a1530);min-height:175px;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#b090d0" stroke-width="1" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        <span style="color:#b090d0;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">TEXTURE WORK</span>
+        <span style="color:#806090;font-size:10px;font-family:'Barlow',sans-serif;">3D Wall Design</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">3D Texture Design</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">Clifton</div>
+      </div>
+    </div>
+
+    <div class="gallery-item wide" style="background:#0a1020;">
+      <div class="gallery-mock" style="background:linear-gradient(135deg,#0a1020,#102040);min-height:175px;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6090c0" stroke-width="1" stroke-linecap="round"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M10 20v-5h4v5"/></svg>
+        <span style="color:#6090c0;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">COMMERCIAL</span>
+        <span style="color:#405870;font-size:10px;font-family:'Barlow',sans-serif;">Office Complete Renovation</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">Commercial Office</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">SITE Area, Karachi</div>
+      </div>
+    </div>
+
+    <div class="gallery-item" style="background:#1a1000;">
+      <div class="gallery-mock" style="background:linear-gradient(135deg,#1a1000,#2a1c00);min-height:175px;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#c8a030" stroke-width="1" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <span style="color:#c8a030;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">POP WORK</span>
+        <span style="color:#806820;font-size:10px;font-family:'Barlow',sans-serif;">Ceiling Design</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">POP Ceiling</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">DHA Karachi</div>
+      </div>
+    </div>
+
+    <div class="gallery-item" style="background:#0a1a10;">
+      <div class="gallery-mock" style="background:linear-gradient(135deg,#0a1a10,#102818);min-height:175px;">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#50c080" stroke-width="1" stroke-linecap="round"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span style="color:#50c080;font-size:11px;letter-spacing:2px;font-family:'Barlow',sans-serif;">WATER-BASED</span>
+        <span style="color:#308050;font-size:10px;font-family:'Barlow',sans-serif;">Kids Room Special</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">Water-Based Paint</div>
+        <div style="font-size:11px;color:#c8a050;margin-top:6px;font-family:'Barlow',sans-serif;">Gulberg, Karachi</div>
+      </div>
+    </div>
+
+  </div>
+  <div class="gallery-note">
+    Yeh sirf kuch examples hain. Apne ghar ka kaam dikhne ke liye <a href="https://wa.me/923191040008" target="_blank">WhatsApp par photos bhejein</a> — hum estimate denge!
+  </div>
+</section>
+
+<!-- ─── MAP ─── -->
+<section class="section alt" id="map">
+  <div class="section-header">
+    <div class="section-eyebrow"><span>Hamaari Location</span></div>
+    <h2 class="section-title">Hum Kahan Hain</h2>
+    <p class="section-desc">F.B Area, Karachi mein based — poore Karachi mein service available hai.</p>
+  </div>
+  <div class="map-layout">
+    <div class="map-info-cards">
+      <div class="map-card">
+        <div class="map-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <span class="map-card-label">Hamara Pata</span>
+          <div class="map-card-val">Sur #0884, Plot B-554, Block-2,<br>Bhangoria Goth, F.B Area,<br>Karachi, Pakistan.</div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="map-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.16a16 16 0 006.93 6.93l1.52-1.52a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div>
+          <span class="map-card-label">Call Karein</span>
+          <div class="map-card-val">+92 319 1040008<br>+92 336 2229590</div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="map-card-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <span class="map-card-label">Kaam Ka Waqt</span>
+          <div class="map-card-val">Somwar – Shanivaar<br>8:00 AM – 8:00 PM<br><span style="color:var(--gold-mid);">Sunday: By Appointment</span></div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="map-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <span class="map-card-label">Email</span>
+          <div class="map-card-val">HMpaint.pk@gmail.com</div>
+        </div>
+      </div>
+    </div>
+    <div class="map-frame-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.8!2d67.0646!3d24.9465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDU2JzQ3LjQiTiA2N8KwMDMnNTIuNiJF!5e0!3m2!1sen!2spk!4v1234567890"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Master Home Paints Location - F.B Area Karachi">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">Master Home Paints</div>
+      <p class="footer-brand-desc">Karachi ke behtareen paint experts. Ghar ho ya office — hum aapka kaam highest quality ke saath karte hain. Hasnain Khan aur unki team aapki khidmat mein.</p>
+    </div>
+    <div>
+      <span class="footer-col-title">Quick Links</span>
+      <ul class="footer-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#colors">Colors</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-title">Contact</span>
+      <ul class="footer-links">
+        <li><a href="tel:+923191040008">+92 319 1040008</a></li>
+        <li><a href="tel:+923362229590">+92 336 2229590</a></li>
+        <li><a href="mailto:HMpaint.pk@gmail.com">HMpaint.pk@gmail.com</a></li>
+        <li><a href="#contact">F.B Area, Karachi</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Master Home Paints — Hasnain Khan. All rights reserved.</span>
+    <span class="footer-copy">Made with love for Karachi 🤍</span>
+  </div>
+</footer>
+
+<script>
+function showPanel(name) {
+  document.querySelectorAll('.color-panel').forEach(function(p){ p.classList.remove('active'); });
+  document.querySelectorAll('.color-tab').forEach(function(t){ t.classList.remove('active'); });
+  document.getElementById('panel-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
